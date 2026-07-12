@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained model files
+*.pt
+
+# Large generated or downloaded datasets
+*.w2v
+tokens.txt
+wikipedia2text-extracted.txt
+
+# OS files
+.DS_Store
